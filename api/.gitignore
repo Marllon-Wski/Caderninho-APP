@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+caderninho.db
+caderninho.db-shm
+caderninho.db-wal
